@@ -35,10 +35,19 @@ a[href*="://"]:not(.no-mark-external):not(.no-mark) {
 
   // Every `.btn` link already ends with its own "→" in the link text, so the
   // theme's auto-appended external-link icon is redundant here. Suppress it
-  // site-wide for this class rather than per-instance.
-  &::after {
+  // site-wide for this class rather than per-instance. The selector mirrors
+  // the theme's own (a[href*="://"]:not(.no-mark-external):not(.no-mark)),
+  // because a bare `.btn::after` is lower specificity and loses.
+  &[href*="://"]:not(.no-mark-external):not(.no-mark)::after {
     content: none;
   }
+}
+
+// Article list on /blog/: every link is external, so the theme's icon after
+// each one is noise. Suppress it for this list only. Same selector as the
+// theme's icon rule, scoped by .article-list so it wins on specificity.
+.article-list a[href*="://"]:not(.no-mark-external):not(.no-mark)::after {
+  content: none;
 }
 
 .dl-table {
