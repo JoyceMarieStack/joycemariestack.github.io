@@ -64,3 +64,9 @@ a[href*="://"]:not(.no-mark-external):not(.no-mark) {
     margin: 1rem 0;
   }
 }
+
+// Hide the theme's "DESCRIPTION" note under page titles. The front-matter
+// `description:` still feeds <meta name="description"> and og:description.
+.page > header > .note-sm {
+  display: none;
+}
