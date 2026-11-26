@@ -12,7 +12,7 @@ Figuring out work. Writing it down over on **Commune**.
 - [{{ article.title }}]({{ article.url }}) · {{ article.date | date: "%-d %b %Y" }}
 {%- endfor %}
 
-[Read on Commune →](https://usecommune.com/n/joycestack){:.btn} [Subscribe →](https://work.joycestack.com){:.btn}
+[Read on Commune →](https://usecommune.com/n/joycestack){:.btn} [Subscribe →](https://usecommune.com/f/cb47qs){:.btn}
 
 
 ## What is Commune?
