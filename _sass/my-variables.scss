@@ -1,6 +1,13 @@
-// The theme's default $break-point-dynamic computes to 1664px (based on
-// content width + sidebar width + margins), which is wider than most
-// laptop screens. That hides the TOC, third-column content, and other
-// "large screen" features for most visitors. Lowering it so those
-// features show up on typical wide laptop/desktop windows too.
-$break-point-dynamic: 1280px;
+// $break-point-dynamic is where the theme switches to its three-column
+// layout: sidebar and right-hand column (TOC) both become
+// calc(50% - $half-content) wide, and the content is centred.
+//
+// It was lowered to 1280px once, to show the /projects/ TOC on laptops.
+// That broke the theme's own formula: between 1280px and ~1664px the
+// drawer shrank to 144-350px while .sidebar-sticky stayed 21rem wide and
+// centred, so the tagline was clipped on both sides. Three columns need
+// sidebar + margins + content + TOC, about 104rem; they don't fit below it.
+//
+// Keep it derived from the other layout variables. If $sidebar-width or
+// $content-width-5 is overridden here, this line must come after them.
+$break-point-dynamic: $content-width-5 + (2 * $content-margin-5) + (2 * $sidebar-width);
