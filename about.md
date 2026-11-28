@@ -30,4 +30,4 @@ More on all of it on the [Projects page](/projects/).
 
 ## Get in Touch
 
-You can find me on [LinkedIn](https://www.linkedin.com/in/joycestack/) or reach out [by email](mailto:joyce@joycestack.com). I write about what I find on the [blog](/blog/).
+You can find me on [LinkedIn](https://www.linkedin.com/in/joycestack/) or reach out [by email](mailto:joyce@joycestack.com). I write about what I find on the [blog](/blog/). Everything that isn't work goes in [Midlife in Motion](https://usecommune.com/n/midlife-in-motion).
